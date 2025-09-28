@@ -1,0 +1,9 @@
+ccxt
+pandas
+numpy
+ta
+aiohttp
+websockets
+matplotlib
+scipy
+python-dotenv
